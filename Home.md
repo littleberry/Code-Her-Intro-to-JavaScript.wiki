@@ -1,0 +1,1 @@
+# Welcome to the Code(Her) Intro to JavaScript Workshop wiki!
