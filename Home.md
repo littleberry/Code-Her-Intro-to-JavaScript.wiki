@@ -2,3 +2,4 @@
 
 ## Pages
 + [[Glossary|glossary]]: A list of terms encountered in the workshop
++ [[Additional Resources|additional-resources]]: Resources for further learning
