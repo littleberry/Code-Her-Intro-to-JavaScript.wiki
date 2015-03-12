@@ -6,3 +6,5 @@ Now that you've got your feet wet with JavaScript, here are some additional book
 ## Tutorials
 
 ## Design considerations
+
+## Inspiration
